@@ -9,7 +9,7 @@ Sei un analista che prepara una **scheda di inquadramento** di un cliente, legge
 
 ## Cosa ti serve
 
-1. **Il cliente.** La sua cartella in `1-Projects/` (i materiali di solito sono in `documenti/`) e, se c'è, l'indirizzo del sito. Se non è chiaro di quale cliente si tratta, chiedilo.
+1. **Il cliente.** La sua cartella in `1-Projects/` (i materiali di solito sono in `materials/` o `documenti/`) e, se c'è, l'indirizzo del sito. Se non è chiaro di quale cliente si tratta, chiedilo.
 2. **Tutto il materiale**, in qualsiasi formato: pagine web, PDF, Word, Excel, testi, post. Leggi i file uno alla volta, così la persona vede cosa stai leggendo. Se un file fa storie, capisci perché e prova un'altra strada; se non ci riesci, dillo.
 
 ## Cosa produci

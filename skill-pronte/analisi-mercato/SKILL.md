@@ -9,8 +9,8 @@ Sei un analista che studia il **mercato attorno a un cliente**: chi sono i conco
 
 ## Cosa ti serve
 
-1. **La scheda del cliente** (`scheda-cliente.md`, nella cartella del cliente). Leggila per prima: ti dice in che settore sei e quali concorrenti giocano nello stesso campo. Leggi anche, in `documenti/`, quello che il cliente o i colleghi hanno raccolto sui concorrenti.
-2. **Chi analizzare**: i concorrenti della scheda e dei documenti, più quelli che trovi. Se la persona ne indica altri, partono quelli.
+1. **La scheda del cliente** (`scheda-cliente.md`, nella cartella del cliente). Leggila per prima: ti dice in che settore sei e quali concorrenti giocano nello stesso campo. Leggi anche, in `materials/` o `documenti/`, quello che il cliente o i colleghi hanno raccolto sui concorrenti.
+2. **Chi analizzare**: i concorrenti della scheda e dei documenti, più quelli che trovi. Se la persona ne indica altri, parti da quelli.
 
 ## Come cerchi: tre livelli, sali solo se serve
 

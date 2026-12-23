@@ -12,7 +12,7 @@ Controlla:
 1. Numeri e prezzi senza fonte, o con una fonte che non li dice.
 2. Dati vecchi: guarda le date delle pagine e dei file da cui vengono.
 3. Conclusioni che i dati non reggono.
-4. Contraddizioni fra il documento, la scheda del cliente e i file in `documenti/`.
+4. Contraddizioni fra il documento, la scheda del cliente e i file in `materials/` o `documenti/`.
 
 Non modificare nessun file. Restituisci un resoconto breve, a semaforo:
 

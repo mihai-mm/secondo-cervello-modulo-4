@@ -23,30 +23,30 @@ Due motivi:
 - **README**: la pagina di benvenuto, quella che si apre da sola quando entri in un repo (l'hai già vista aprendo questo).
 - **Code** (il pulsante verde in alto): il pulsante da cui scarichi. Lì dentro trovi "Download ZIP".
 - **Download ZIP**: scarica tutto come un'unica cartella compressa. Nessuno strumento, solo il browser.
-- **Clone** (clonare): scaricare l'intero repo con uno strumento a riga di comando. Per il corso non serve: usi il ZIP.
+- **Clone** (clonare): scaricare l'intero repo con uno strumento a riga di comando. Se segui il modo più semplice del README, lo fa Claude per te; a mano usi lo ZIP.
 - **Commit**: una modifica salvata, con data e una breve descrizione. La storia di un progetto è una fila di commit.
 - **Branch** (ramo): una versione del progetto. Quella principale si chiama quasi sempre "main". Per ora non ti serve.
 - **Issue** e **Pull request**: strumenti con cui gli sviluppatori segnalano problemi e propongono modifiche. Non ti servono per il corso; se li vedi, ora sai cosa sono.
 - **Star** (la stellina in alto): un "mi piace" / segnalibro per ritrovare un repo più tardi.
 
-## Come scarichi il materiale di questa lezione
+## Come scarichi il materiale di questo modulo
 
 Il link al repo lo trovi su Skool, nella classroom di AlchemIA. Scarica solo da quel link.
 
 1. **Scarica lo ZIP.** Dal repo premi il pulsante verde **Code** in alto a destra, poi **Download ZIP**. Il file finisce nei tuoi Download.
-2. **Aprilo.** Sul Mac fai doppio clic sul file ZIP: compare una cartella. Su Windows, tasto destro e **Estrai tutto**. Se Windows dà un errore durante l'estrazione, quasi sempre il nome è troppo lungo: rinomina lo ZIP in `L3.zip` e riprova.
+2. **Aprilo.** Sul Mac fai doppio clic sul file ZIP: compare una cartella. Su Windows, tasto destro e **Estrai tutto**. Se Windows dà un errore durante l'estrazione, quasi sempre il nome è troppo lungo: rinomina lo ZIP in `M4.zip` e riprova.
 3. **Spostala nel tuo vault.** Trascina la cartella scaricata dentro `0-Inbox/` del tuo vault: è il passo che permette a Claude di leggerla (vedi più sotto).
 
 Per **leggere** i documenti non devi installare niente: si aprono già formattati qui sul sito, basta cliccarci sopra.
 
-## Dal ZIP al tuo vault
+## Dallo ZIP al tuo vault
 
 Claude ha una regola: **lavora solo dentro il tuo vault.** Una cartella che resta nei Download, Claude non la legge e la guida non parte.
 
 Quindi, dopo aver scaricato e aperto lo ZIP:
 
 1. Apri la cartella del tuo vault (quella con dentro `LEGGIMI.md`).
-2. **Trascina la cartella scaricata dentro `0-Inbox`** del vault, con il Finder. Tutta la cartella, senza aprirla.
-3. Apri nell'app di Claude una conversazione nuova nella cartella del vault e scrivi: **«leggi INIZIA QUI e guidami»**. Claude trova il file nella cartella che hai appena messo in `0-Inbox`, ti chiede cosa vuoi fare oggi e ti accompagna.
+2. **Trascina la cartella scaricata dentro `0-Inbox`** del vault, con il Finder (su Windows, con Esplora file). Tutta la cartella, senza aprirla.
+3. Apri nell'app di Claude una conversazione nuova nella cartella del vault e scrivi: **«leggi INIZIA QUI del Modulo 4 e guidami»**. Claude trova il file nella cartella che hai appena messo in `0-Inbox`, ti chiede cosa vuoi fare oggi e ti accompagna.
 
 La guida, le skill pronte e il cliente di esempio sono già dentro la cartella: non devi spostare altro.
